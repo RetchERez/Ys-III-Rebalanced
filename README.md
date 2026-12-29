@@ -53,3 +53,7 @@ python .\tests\mesen\run.py 'C:\path\to\Mesen.exe' 'D:\SNES\Roms\Ys III - Wander
 ```
 
 [Encounter balance](docs/encounter-balance.md) records the gear, levels, input strategies, results, and fixture limits for boss tests. [Timer evidence](docs/timer-evidence.md) describes the observed post-hit protection window. The trace directory also holds isolated arithmetic and live replay results.
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
